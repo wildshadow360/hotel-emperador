@@ -6,6 +6,8 @@
 -- Tiempo de generación: 11-12-2026 a las 17:42:41
 -- Versión del servidor: 8.4.7
 -- Versión de PHP: 8.2.29
+-- Email: admin@elemperador.pe
+-- Contraseña: Emperador2026!
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
